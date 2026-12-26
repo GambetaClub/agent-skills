@@ -1,6 +1,29 @@
+<div align="center">
+
 # agent-skills
 
-Claude Code skills for autonomous task runs, parallel PRs, PR walkthroughs, pair-programming, product planning and storytelling. Drop a folder into `~/.claude/skills/` and restart Claude Code.
+**Claude Code skills that take a task from idea to merged pull request.**
+
+<p><a href="#install"><img src="https://img.shields.io/badge/install-copy_a_folder-2b6cb0" alt="Install by copying a folder"></a></p>
+
+<p>
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#skills">Skills</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#privacy">Privacy</a>
+</p>
+
+</div>
+
+Claude Code skills for autonomous task runs, parallel PRs, PR walkthroughs, pair-programming, product planning and storytelling.
+
+## How it works
+
+1. Copy the folder of a skill you want into `~/.claude/skills/`.
+2. Restart Claude Code.
+3. Ask for the skill by name, or say its trigger phrase (for example "full send").
+
+## Skills
 
 | Skill | What it does |
 |---|---|
@@ -19,4 +42,16 @@ Claude Code skills for autonomous task runs, parallel PRs, PR walkthroughs, pair
 | `agent-lab` | One subagent per version to compare several UI variants side by side |
 | `daily-audio-brief` | Spoken daily brief |
 
+## Install
+
+```sh
+git clone https://github.com/GambetaClub/agent-skills
+mkdir -p ~/.claude/skills
+cp -R agent-skills/review-loop ~/.claude/skills/
+```
+
 `<your-gh-username>` in `parallel-prs` is a placeholder for your GitHub login. Several skills assume the GitHub CLI (`gh`) and `~/.claude/` paths.
+
+## Privacy
+
+A skill is a text file of instructions, two of them with a shell script. Read it before you install it: your agent will follow it with your tools and accounts.
